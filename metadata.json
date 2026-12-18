@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield AI",
+  "description": "Detect Threats. Protect Your Digital World. AI-powered scam, phishing, and fraud detection platform with explainable risk scoring and detailed security reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
